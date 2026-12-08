@@ -31,9 +31,7 @@ PostgreSQL, pgAdmin 4, SQL (CTEs, window functions, percentiles, conditional agg
 
 ```
 nyc-311-sql-analysis/
-├── README.md
-├── data/
-│   └── README.md              download instructions
+├── README.md           download instructions
 ├── sql/
 │   ├── 01_schema.sql          tables, staging load, staging-to-clean insert
 │   ├── 02_cleaning.sql        data quality profile and requests_clean view
@@ -74,7 +72,7 @@ nyc-311-sql-analysis/
 ## Reproducing this project
 
 1. Install PostgreSQL and create a database named `nyc311`.
-2. Download the data as described in [`data/README.md`](data/README.md).
+2. Download the data as described in [`README.md`](README.md).
 3. Run `sql/01_schema.sql` to create the tables, then load the CSVs with `psql`'s `\copy` (the commands are in comments in that file). On Windows, include `ENCODING 'UTF8'` for the 311 file.
 4. Run `sql/02_cleaning.sql`, then `sql/03_analysis.sql` and `sql/04_dashboard_views.sql`.
 5. Open `dashboard/nyc311_dashboard.pbix` in Power BI Desktop and point the PostgreSQL connection at your local `nyc311` database.
