@@ -4,7 +4,7 @@ An end-to-end analysis of every NYC 311 service request created in 2025, joined 
 
 ![Dashboard screenshot](dashboard/nyc311_dashboard.png)
 
-*A PDF export of the dashboard is in [`dashboard/`](nyc_311/dashboard/).*
+
 
 ## Key findings
 
