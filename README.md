@@ -2,9 +2,9 @@
 
 An end-to-end analysis of every NYC 311 service request created in 2025, joined to daily weather, using PostgreSQL for the analysis and Power BI for the dashboard. The project asks how quickly the city resolves requests, how that varies by agency and complaint type, and how much weather explains the volume of complaints.
 
-![Dashboard screenshot](dashboard/dashboard.png)
+![Dashboard screenshot](dashboard/nyc311_dashboard.png)
 
-*A PDF export of the dashboard is in [`dashboard/`](dashboard/).*
+*A PDF export of the dashboard is in [`dashboard/`](nyc_311/dashboard/).*
 
 ## Key findings
 
